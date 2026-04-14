@@ -54,3 +54,4 @@ sequenceDiagram
     ClientApp->>AuthServerBackend: POST /token
 
     AuthServerBackend-->>ClientApp: access_token
+```
